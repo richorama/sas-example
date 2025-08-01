@@ -20,11 +20,6 @@ from dotenv import load_dotenv
 # Load environment variables from .env file
 load_dotenv()
 
-# Debug: Check if .env file exists and what load_dotenv returns
-import os.path
-env_file_exists = os.path.exists('.env')
-print(f"Debug - .env file exists: {env_file_exists}")
-
 # Configuration - These values are loaded from the .env file
 STORAGE_ACCOUNT_NAME = os.getenv("STORAGE_ACCOUNT_NAME")
 STORAGE_ACCOUNT_KEY = os.getenv("STORAGE_ACCOUNT_KEY") 

@@ -21,9 +21,9 @@ A simple Python script demonstrating how to create and use Shared Access Signatu
    pip install -r requirements.txt
    ```
 
-2. Copy the example environment file and update it with your Azure Storage details:
+2. Copy the example environment file and configure it:
    ```bash
-   cp .env .env.local  # Optional: create a local copy
+   cp .env.example .env
    ```
    
    Edit the `.env` file and replace the placeholder values:
